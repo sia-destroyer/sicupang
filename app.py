@@ -93,8 +93,6 @@ def main():
                     url_path="penjualan"),
             st.Page(halaman_daftar_harga, title="Daftar Harga", icon=":material/price_change:",
                     url_path="daftar-harga"),
-            st.Page(halaman_penyesuaian, title="Penyesuaian", icon=":material/tune:",
-                    url_path="penyesuaian"),
             st.Page(halaman_tarik_uang, title="Tarik Uang", icon=":material/payments:",
                     url_path="tarik-uang"),
         ],
